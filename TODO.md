@@ -16,11 +16,16 @@
 - [x] Step 13: Implement role-based signup with all three roles
 - [x] Step 14: Implement role-based dashboard redirection after login
 - [x] Step 15: Update signup to redirect to login page
+- [x] Step 16: Add sample events to database
+- [x] Step 17: Change currency from USD ($) to INR (₹)
 
 ## Notes
 - Database schema created with 3 tables: profiles, events, bookings
 - Storage bucket created for event images with 1MB limit and auto-compression
 - RLS policies configured for role-based access (user, organizer, admin)
+- **Sample Events**: Added 6 events covering all categories (Music, Sports, Technology, Arts, Food, Business)
+- **Currency**: Changed from USD ($) to Indian Rupees (₹) throughout the application
+- **Event Pricing**: Sample events priced in INR (₹300 to ₹4500)
 - **Role-Based Signup**: Users can select "Event Attendee" (user), "Event Organizer" (organizer), or "Platform Admin" (admin)
 - **Signup Flow**: After signup → redirected to login page (no auto-login)
 - **Login Redirection**: After login → auto-redirect based on role:

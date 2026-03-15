@@ -215,7 +215,7 @@ export default function EventDetailsPage() {
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold">${event.price}</span>
+                  <span className="text-2xl font-bold">₹{event.price}</span>
                   <span className="text-sm text-muted-foreground">per ticket</span>
                 </div>
 
@@ -259,7 +259,7 @@ export default function EventDetailsPage() {
                       </div>
                       <div className="flex items-center justify-between text-lg font-semibold">
                         <span>Total:</span>
-                        <span>${(event.price * quantity).toFixed(2)}</span>
+                        <span>₹{(event.price * quantity).toFixed(2)}</span>
                       </div>
                     </div>
                     <DialogFooter>
@@ -322,7 +322,7 @@ export default function EventDetailsPage() {
                         </div>
                         <div className="flex items-center justify-between text-lg font-semibold pt-4 border-t">
                           <span>Total Amount:</span>
-                          <span>${(event.price * quantity).toFixed(2)}</span>
+                          <span>₹{(event.price * quantity).toFixed(2)}</span>
                         </div>
                       </div>
                       <DialogFooter>

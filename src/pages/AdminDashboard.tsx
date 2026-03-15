@@ -305,7 +305,7 @@ export default function AdminDashboard() {
                         <TableCell className="font-mono text-sm">{booking.booking_id}</TableCell>
                         <TableCell>{booking.event.title}</TableCell>
                         <TableCell>{booking.quantity}</TableCell>
-                        <TableCell>${booking.total_price}</TableCell>
+                        <TableCell>₹{booking.total_price}</TableCell>
                         <TableCell className="capitalize">{booking.status}</TableCell>
                       </TableRow>
                     ))}

@@ -361,7 +361,7 @@ export default function OrganizerDashboard() {
                       name="price"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Price ($)</FormLabel>
+                          <FormLabel>Price (₹)</FormLabel>
                           <FormControl>
                             <Input type="number" step="0.01" min="0" placeholder="0.00" {...field} />
                           </FormControl>
@@ -451,7 +451,7 @@ export default function OrganizerDashboard() {
                   </div>
                   <div className="flex items-center gap-2 text-sm">
                     <DollarSign className="h-4 w-4 text-muted-foreground" />
-                    <span className="font-semibold">${event.price}</span>
+                    <span className="font-semibold">₹{event.price}</span>
                   </div>
                   <div className="flex items-center gap-2 text-sm">
                     <Ticket className="h-4 w-4 text-muted-foreground" />
