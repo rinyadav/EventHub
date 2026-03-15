@@ -59,6 +59,13 @@ export default function LandingPage() {
     return ((event.total_tickets - event.available_tickets) / event.total_tickets) * 100;
   };
 
+  const scrollToEvents = () => {
+    const eventsSection = document.getElementById('events');
+    if (eventsSection) {
+      eventsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <PublicLayout>
       {/* Hero Section */}
@@ -83,8 +90,8 @@ export default function LandingPage() {
               Book tickets for concerts, sports, conferences, and more. Your next unforgettable experience is just a click away.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
-              <Button size="lg" asChild>
-                <Link to="#events">Browse Events</Link>
+              <Button size="lg" onClick={scrollToEvents}>
+                Browse Events
               </Button>
               <Button size="lg" variant="outline" asChild>
                 <Link to="/signup">Get Started</Link>

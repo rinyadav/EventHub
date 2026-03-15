@@ -19,6 +19,7 @@
 - [x] Step 16: Add sample events to database
 - [x] Step 17: Change currency from USD ($) to INR (₹)
 - [x] Step 18: Add beautiful background image to hero section
+- [x] Step 19: Fix Browse Events button scroll functionality
 
 ## Notes
 - Database schema created with 3 tables: profiles, events, bookings
