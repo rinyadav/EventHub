@@ -18,6 +18,7 @@
 - [x] Step 15: Update signup to redirect to login page
 - [x] Step 16: Add sample events to database
 - [x] Step 17: Change currency from USD ($) to INR (₹)
+- [x] Step 18: Add beautiful background image to hero section
 
 ## Notes
 - Database schema created with 3 tables: profiles, events, bookings
@@ -26,6 +27,7 @@
 - **Sample Events**: Added 6 events covering all categories (Music, Sports, Technology, Arts, Food, Business)
 - **Currency**: Changed from USD ($) to Indian Rupees (₹) throughout the application
 - **Event Pricing**: Sample events priced in INR (₹300 to ₹4500)
+- **Hero Background**: Added vibrant event venue background image with gradient overlays for better text readability
 - **Role-Based Signup**: Users can select "Event Attendee" (user), "Event Organizer" (organizer), or "Platform Admin" (admin)
 - **Signup Flow**: After signup → redirected to login page (no auto-login)
 - **Login Redirection**: After login → auto-redirect based on role:
